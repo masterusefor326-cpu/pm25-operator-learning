@@ -1,0 +1,27 @@
+# Data — do NOT commit large datasets (25MB / 99MB here)
+*.csv
+merged_reshaped_PM2.5.csv
+PM25_*_Imputed_*.csv
+
+# Trained models / outputs
+*.pth
+PM25_Complete_Analysis/
+*.png
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
